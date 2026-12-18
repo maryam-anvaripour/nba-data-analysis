@@ -1,0 +1,54 @@
+team_id,franchise_name,location,seasons_played,seasons_played_FT,total_matches,total_wins,total_loss,w_l_ratio,playoff_appearances,Championships,coach,leageus,HOF_count,ASG_count,arena_name
+1,Atlanta Hawks,"Atlanta, Georgia",77,1949-50 to 2025-26,6057,2984,3073,493 W-L%,49,1,Q. Snyder,['NBA'],23,96,State Farm Arena
+2,Boston Celtics,"Boston, Massachusetts",80,1946-47 to 2025-26,6231,3718,2513,597 W-L%,62,18,J. Mazzulla,"['BAA', 'NBA']",38,155,TD Garden
+3,Brooklyn Nets,"Brooklyn, New York",59,1967-68 to 2025-26,4727,2065,2662,437 W-L%,31,2,J. FernÃ¡ndez Torres,"['ABA', 'NBA']",14,45,Barclays Center
+4,Charlotte Hornets,"Charlotte, North Carolina",36,1988-89 to 2025-26,2831,1206,1625,426 W-L%,10,0,C. Lee,['NBA'],5,14,Spectrum Center
+5,Chicago Bulls,"Chicago, Illinois",60,1966-67 to 2025-26,4798,2439,2359,508 W-L%,36,6,B. Donovan,['NBA'],13,57,United Center
+6,Cleveland Cavaliers,"Cleveland, Ohio",56,1970-71 to 2025-26,4472,2116,2356,473 W-L%,25,1,K. Atkinson,['NBA'],6,48,Rocket Arena
+7,Dallas Mavericks,"Dallas, Texas",46,1980-81 to 2025-26,3661,1849,1812,505 W-L%,25,1,J. Kidd,['NBA'],8,38,American Airlines Center
+8,Denver Nuggets,"Denver, Colorado",59,1967-68 to 2025-26,4731,2441,2290,516 W-L%,40,1,D. Adelman,"['ABA', 'NBA']",14,66,Ball Arena
+9,Detroit Pistons,"Detroit, Michigan",78,1948-49 to 2025-26,6116,2898,3218,474 W-L%,43,3,J. Bickerstaff,"['BAA', 'NBA']",22,107,Little Caesars Arena
+10,Golden State Warriors,"San Francisco, California",80,1946-47 to 2025-26,6222,3036,3186,488 W-L%,38,7,S. Kerr,"['BAA', 'NBA']",20,102,Chase Center
+11,Houston Rockets,"Houston, Texas",59,1967-68 to 2025-26,4721,2443,2278,517 W-L%,35,2,I. Udoka,['NBA'],14,63,Toyota Center
+12,Indiana Pacers,"Indianapolis, Indiana",59,1967-68 to 2025-26,4730,2413,2317,510 W-L%,38,3,R. Carlisle,"['ABA', 'NBA']",9,53,Gainbridge Fieldhouse
+13,Los Angeles Clippers,"Los Angeles, California",56,1970-71 to 2025-26,4477,1906,2571,426 W-L%,19,0,T. Lue,['NBA'],9,35,Intuit Dome
+14,Los Angeles Lakers,"Los Angeles, California",78,1948-49 to 2025-26,6119,3622,2497,592 W-L%,65,17,J. Redick,"['BAA', 'NBA']",33,147,Crypto.com Arena
+15,Memphis Grizzlies,"Memphis, Tennessee",31,1995-96 to 2025-26,2428,1061,1367,437 W-L%,14,0,T. Iisalo,['NBA'],3,10,FedExForum
+16,Miami Heat,"Miami, Florida",38,1988-89 to 2025-26,3003,1578,1425,525 W-L%,26,3,E. Spoelstra,['NBA'],7,41,Kaseya Center
+17,Milwaukee Bucks,"Milwaukee, Wisconsin",58,1968-69 to 2025-26,4643,2453,2190,528 W-L%,37,2,D. Rivers,['NBA'],16,54,Fiserv Forum
+18,Minnesota Timberwolves,"Minneapolis, Minnesota",37,1989-90 to 2025-26,2912,1219,1693,419 W-L%,13,0,C. Finch,['NBA'],2,24,Target Center
+19,New Orleans Pelicans,"New Orleans, Louisiana",24,2002-03 to 2025-26,1887,860,1027,456 W-L%,9,0,W. Green,['NBA'],0,19,Smoothie King Center
+20,New York Knicks,"New York, New York",80,1946-47 to 2025-26,6223,3048,3175,490 W-L%,46,2,M. Brown,"['BAA', 'NBA']",25,102,Madison Square Garden (IV)
+21,Oklahoma City Thunder,"Oklahoma City, Oklahoma",59,1967-68 to 2025-26,4725,2568,2157,543 W-L%,34,2,M. Daigneault,['NBA'],11,71,Paycom Center
+22,Orlando Magic,"Orlando, Florida",37,1989-90 to 2025-26,2921,1376,1545,471 W-L%,18,0,J. Mosley,['NBA'],8,25,Kia Center
+23,Philadelphia 76ers,"Philadelphia, Pennsylvania",77,1949-50 to 2025-26,6057,3144,2913,519 W-L%,54,3,N. Nurse,['NBA'],21,112,Xfinity Mobile Arena
+24,Phoenix Suns,"Phoenix, Arizona",58,1968-69 to 2025-26,4643,2486,2157,535 W-L%,33,0,J. Ott,['NBA'],13,71,Mortgage Matchup Center
+25,Portland Trail Blazers,"Portland, Oregon",56,1970-71 to 2025-26,4481,2345,2136,523 W-L%,37,1,T. Splitter,['NBA'],8,45,Moda Center
+26,Sacramento Kings,"Sacramento, California",78,1948-49 to 2025-26,6123,2796,3327,457 W-L%,30,1,D. Christie,"['BAA', 'NBA']",18,79,Golden 1 Center
+27,San Antonio Spurs,"San Antonio, Texas",59,1967-68 to 2025-26,4728,2742,1986,580 W-L%,47,5,M. Johnson,"['ABA', 'NBA']",13,78,Frost Bank Center
+28,Toronto Raptors,"Toronto, Canada",31,1995-96 to 2025-26,2429,1148,1281,473 W-L%,13,1,D. Rajakovic,['NBA'],5,26,Scotiabank Arena
+29,Utah Jazz,"Salt Lake City, Utah",52,1974-75 to 2025-26,4149,2206,1943,532 W-L%,31,0,W. Hardy,['NBA'],8,51,Delta Center
+30,Washington Wizards,"Washington, District of Columbia",65,1961-62 to 2025-26,5203,2299,2904,442 W-L%,30,1,B. Keefe,['NBA'],18,64,Capital One Arena
+31,Anderson Packers,"Anderson, Indiana",1,1949-50 to 1949-50,64,37,27,578 W-L%,1,0,H. Schultz,['NBA'],0,0,Anderson High School Wigwam
+32,Baltimore Bullets,"Baltimore, Maryland",8,1947-48 to 1954-55,450,158,292,351 W-L%,3,1,C. Bee,"['BAA', 'NBA']",2,5,Baltimore Coliseum
+33,Chicago Stags,"Chicago, Illinois",4,1946-47 to 1949-50,237,145,92,612 W-L%,4,0,P. Brownstein,"['BAA', 'NBA']",1,0,Chicago Stadium
+34,Cleveland Rebels,"Cleveland, Ohio",1,1946-47 to 1946-47,60,30,30,500 W-L%,1,0,D. Dehnert,['BAA'],0,0,Cleveland Arena
+35,Denver Nuggets,"Denver, Colorado",1,1949-50 to 1949-50,62,11,51,177 W-L%,0,0,J. Darden,['NBA'],0,0,Denver Auditorium Arena
+36,Detroit Falcons,"Detroit, Michigan",1,1946-47 to 1946-47,60,20,40,333 W-L%,0,0,G. Curtis,['BAA'],0,0,Detroit Olympia
+37,Indianapolis Jets,"Indianapolis, Indiana",1,1948-49 to 1948-49,60,18,42,300 W-L%,0,0,B. Hale,['BAA'],0,0,Hinkle Fieldhouse
+38,Indianapolis Olympians,"Indianapolis, Indiana",4,1949-50 to 1952-53,269,132,137,491 W-L%,4,0,H. Schaefer,['NBA'],0,5,Hinkle Fieldhouse
+39,Kentucky Colonels,"Louisville, Kentucky",9,1967-68 to 1975-76,744,448,296,602 W-L%,9,1,H. Brown,['ABA'],3,25,Freedom Hall
+40,Memphis Sounds,"Memphis, Tennessee",8,1967-68 to 1974-75,660,275,385,417 W-L%,4,0,J. Mullaney,['ABA'],2,17,Mid-South Coliseum
+41,Pittsburgh Condors,"Pittsburgh, Pennsylvania",5,1967-68 to 1971-72,408,180,228,441 W-L%,2,1,J. McMahon,['ABA'],1,12,Pittsburgh Civic Arena
+42,Pittsburgh Ironmen,"Pittsburgh, Pennsylvania",1,1946-47 to 1946-47,60,15,45,250 W-L%,0,0,P. Birch,['BAA'],0,0,Duquesne Gardens
+43,Providence Steamrollers,"Providence, Rhode Island",3,1946-47 to 1948-49,168,46,122,274 W-L%,0,0,K. Loeffler,['BAA'],0,0,Rhode Island Auditorium
+44,San Diego Sails,"San Diego, California",4,1972-73 to 1975-76,263,101,162,384 W-L%,2,0,B. Musselman,['ABA'],0,4,San Diego Sports Arena
+45,Sheboygan Red Skins,"Sheboygan, Wisconsin",1,1949-50 to 1949-50,62,22,40,355 W-L%,1,0,K. Suesens,['NBA'],0,0,Sheboygan Municipal Auditorium and Armory
+46,Spirits of St. Louis,"St. Louis, Missouri",9,1967-68 to 1975-76,744,334,410,449 W-L%,5,0,R. Thorn,['ABA'],2,17,St. Louis Arena
+47,St. Louis Bombers,"St. Louis, Missouri",4,1946-47 to 1949-50,237,122,115,515 W-L%,3,0,G. Lewis,"['BAA', 'NBA']",1,0,St. Louis Arena
+48,The Floridians,"Miami, Florida",5,1967-68 to 1971-72,408,189,219,463 W-L%,4,0,B. Bass,['ABA'],1,11,Miami Beach Auditorium
+49,Toronto Huskies,"Toronto, Canada",1,1946-47 to 1946-47,60,22,38,367 W-L%,0,0,E. Sadowski,['BAA'],0,0,Maple Leaf Gardens
+50,Utah Stars,"Salt Lake City, Utah",9,1967-68 to 1975-76,676,366,310,541 W-L%,6,1,T. Nissalke,['ABA'],3,20,Salt Palace
+51,Virginia Squires,"Norfolk, Virginia",9,1967-68 to 1975-76,743,326,417,439 W-L%,6,1,A. Bianchi,['ABA'],4,16,Norfolk Scope
+52,Washington Capitols,"Washington, District of Columbia",5,1946-47 to 1950-51,271,157,114,579 W-L%,4,0,B. McKinney,"['BAA', 'NBA']",1,0,Uline Arena
+53,Waterloo Hawks,"Waterloo, Iowa",1,1949-50 to 1949-50,62,19,43,306 W-L%,0,0,C. Shipp,['NBA'],0,0,McElroy Auditorium

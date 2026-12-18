@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bbref"
+version = "0.1.0"
+description = "Scrapers, processing pipeline and SQLite database for NBA data from Basketball-Reference"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0",
+    "sqlalchemy>=2.0",
+]
+
+[project.optional-dependencies]
+scraping = ["requests", "beautifulsoup4", "selenium>=4.6", "random-user-agent"]
+analysis = ["scipy", "seaborn", "matplotlib", "jupyter"]
+all = ["bbref[scraping,analysis]"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

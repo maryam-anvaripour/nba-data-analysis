@@ -1,0 +1,15 @@
+# Core: build the database from the shipped CSV files
+pandas>=2.0
+sqlalchemy>=2.0
+
+# Analysis notebook
+scipy
+seaborn
+matplotlib
+jupyter
+
+# Scraping (only needed to refresh the data)
+requests
+beautifulsoup4
+selenium>=4.6
+random-user-agent
